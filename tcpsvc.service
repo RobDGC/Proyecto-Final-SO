@@ -1,0 +1,26 @@
+[Unit]
+Description=Servicio TCP de eventos
+After=network.target
+
+[Service]
+Type=simple
+User=tcpsvc
+Group=tcpsvc
+EnvironmentFile=/etc/tcpsvc/tcpsvc.conf
+ExecStart=/usr/bin/python3 /opt/tcpsvc/tcpsvc.py
+Restart=on-failure
+RestartSec=3
+
+# Límites de recursos
+MemoryMax=100M
+CPUQuota=20%
+TasksMax=50
+
+# Hardening extra
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
