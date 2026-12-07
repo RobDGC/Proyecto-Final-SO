@@ -1,0 +1,8 @@
+#!/usr/bin/env python3
+estudiantes = [
+    ("10160278", "Robert Daniel García Cordero", "correo1@ejemplo.com"),
+    ("10160896", "Julian Espinal Da Costa", "correo2@ejemplo.com"),
+]
+print("=== Proyecto Final Sistemas Operativos - PUCMM ===")
+for id_, nombre, correo in estudiantes:
+    print(f"ID: {id_} | Nombre: {nombre} | Correo: {correo}")
