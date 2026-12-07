@@ -1,0 +1,9 @@
+Package: datos-estudiantes
+Version: 1.0
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3
+Maintainer: Robert García <correo1@ejemplo.com>
+Description: Muestra ID, nombre y correo de los estudiantes
+ Proyecto final de Sistemas Operativos ICC331 - PUCMM.
